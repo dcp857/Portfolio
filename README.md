@@ -1,6 +1,6 @@
 # Dhruv Patel - Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. Open index.html in a browser to preview it; there is no build step.
+A responsive, single-page portfolio built with plain HTML, CSS, and JavaScript. Open index.html in a browser to preview it; there is no build step. Clone the repository with `git clone https://github.com/dcp857/portfolio.git`.
 
 ## Featured project: TradeSageAI
 
